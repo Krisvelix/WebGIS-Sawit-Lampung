@@ -135,8 +135,14 @@ Buka aplikasi melalui:
 
 ## 8. Screenshot Aplikasi
 
-Screenshot tampilan WebGIS akan ditambahkan pada bagian ini.
+### Tampilan Utama WebGIS
+![Tampilan Utama WebGIS](screenshot-1.png)
 
+### Tampilan Fitur dan Peta
+![Tampilan Fitur dan Peta](screenshot-2.png)
+
+### Tampilan Analisis WebGIS
+![Tampilan Analisis WebGIS](screenshot-3.png)
 ## 9. Repository dan Hosting
 
 - **GitHub Repository:** Akan ditambahkan setelah repository dibuat.
