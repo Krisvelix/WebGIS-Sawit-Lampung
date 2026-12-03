@@ -1,0 +1,39 @@
+# Environment dan kredensial
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+
+# Dependensi Node.js
+node_modules/
+**/node_modules/
+
+# File sistem macOS
+.DS_Store
+
+# Log dan file sementara
+*.log
+*.tmp
+
+# File sementara GeoPackage / SQLite
+*.gpkg-wal
+*.gpkg-shm
+*.sqlite-wal
+*.sqlite-shm
+*.db-wal
+*.db-shm
+
+# File sementara QGIS
+*.qgz~
+*.qgs~
+*.qmd~
+
+# File sistem dan editor
+.DS_Store
+Thumbs.db
+.vscode/
+
+# SQL asli berukuran besar (gunakan versi gzip)
+database/webgis_sawit_lampung.sql
+!backend/.env.example

@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WebGIS Kelapa Sawit Provinsi Lampung</title>
+
+    <!-- Library Leaflet -->
+    <link rel="stylesheet"
+          href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+
+    <!-- CSS kita -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    
+<header>
+    <h1>WebGIS Kelapa Sawit Provinsi Lampung</h1>
+    <p>
+        Analisis Spasial Keseimbangan Pasokan TBS Sawit Rakyat,
+        Kapasitas Olah Pabrik Kelapa Sawit, dan Variasi Curah Hujan Bulanan
+    </p>
+</header>
+
+<!-- PANEL CRUD LOKASI PKS -->
+<section class="crud-pks">
+    <h2>Kelola Data Lokasi PKS</h2>
+
+    <form id="form-pks">
+        <input type="hidden" id="pks-id">
+
+        <label for="nama-pks">Nama PKS</label>
+        <input type="text" id="nama-pks" placeholder="Masukkan nama PKS" required>
+
+        <label for="kabupaten-pks">Kabupaten/Kota</label>
+        <input type="text" id="kabupaten-pks" placeholder="Masukkan kabupaten/kota" required>
+
+        <label for="latitude-pks">Latitude</label>
+        <input type="number" step="any" id="latitude-pks" placeholder="Contoh: -5.397" required>
+
+        <label for="longitude-pks">Longitude</label>
+        <input type="number" step="any" id="longitude-pks" placeholder="Contoh: 105.266" required>
+
+        <button type="submit" id="btn-simpan-pks">Tambah Lokasi PKS</button>
+        <button type="button" id="btn-reset-pks">Bersihkan Form</button>
+    </form>
+
+    <div id="daftar-pks">
+        <!-- Daftar PKS akan ditampilkan melalui JavaScript -->
+    </div>
+</section>
+
+<main>
+    <div id="map"></div>
+</main>
+
+<!-- Library Leaflet JavaScript -->
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+<!-- JavaScript WebGIS -->
+<script src="js/script.js"></script>
+
+</body>
+</html>
