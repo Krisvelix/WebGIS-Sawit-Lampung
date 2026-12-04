@@ -1,3 +1,7 @@
+// =====================================
+// ALAMAT API BACKEND
+// =====================================
+const API_BASE = 'http' + '://' + 'localhost:3000';
 
 // =====================================
 // 1. MEMBUAT PETA
@@ -27,7 +31,7 @@ const curahHujanLayer = L.layerGroup().addTo(map);
 // SUMBER DATA: POSTGRESQL + POSTGIS API
 // =====================================
 
-fetch('http://localhost:3000/api/batas-kabupaten')
+fetch(`${API_BASE}/api/batas-kabupaten`)
     .then(response => {
         if (!response.ok) {
             throw new Error('Gagal mengambil data batas kabupaten dari API');
@@ -237,7 +241,7 @@ document.getElementById('pilihBulanHujan').addEventListener('change', function()
 });
 
 // Mengambil data CHIRPS dari PostgreSQL + PostGIS API
-fetch('http://localhost:3000/api/curah-hujan')
+fetch(`${API_BASE}/api/curah-hujan`)
     .then(response => {
         if (!response.ok) {
             throw new Error('Gagal mengambil data CHIRPS dari API');
@@ -284,7 +288,7 @@ fetch('http://localhost:3000/api/curah-hujan')
 // SUMBER DATA: POSTGRESQL + POSTGIS API
 // =====================================
 
-fetch('http://localhost:3000/api/luas-areal-sawit')
+fetch(`${API_BASE}/api/luas-areal-sawit`)
     .then(response => {
         if (!response.ok) {
             throw new Error('Gagal mengambil data luas areal sawit dari API');
@@ -350,7 +354,7 @@ fetch('http://localhost:3000/api/luas-areal-sawit')
 // SUMBER DATA: POSTGRESQL + POSTGIS API
 // =====================================
 
-fetch('http://localhost:3000/api/lokasi-pks-layak-peta')
+fetch(`${API_BASE}/api/lokasi-pks-layak-peta`)
     .then(response => {
         if (!response.ok) {
             throw new Error('Gagal mengambil data lokasi PKS dari API');
@@ -408,7 +412,7 @@ fetch('http://localhost:3000/api/lokasi-pks-layak-peta')
 // SUMBER DATA: POSTGRESQL + POSTGIS API
 // =====================================
 
-fetch('http://localhost:3000/api/buffer-pks-1000m')
+fetch(`${API_BASE}/api/buffer-pks-1000m`)
     .then(response => {
         if (!response.ok) {
             throw new Error('Gagal mengambil buffer PKS 1000m dari API');
@@ -461,7 +465,7 @@ fetch('http://localhost:3000/api/buffer-pks-1000m')
 // SUMBER DATA: POSTGRESQL + POSTGIS API
 // =====================================
 
-fetch('http://localhost:3000/api/buffer-pks-3000m')
+fetch(`${API_BASE}/api/buffer-pks-3000m`)
     .then(response => {
         if (!response.ok) {
             throw new Error('Gagal mengambil buffer PKS 3000m dari API');
@@ -570,7 +574,7 @@ legend.addTo(map);
 // SUMBER DATA: POSTGRESQL + POSTGIS API
 // =====================================
 
-fetch('http://localhost:3000/api/produksi-sawit')
+fetch(`${API_BASE}/api/produksi-sawit`)
     .then(response => {
         if (!response.ok) {
             throw new Error('Gagal mengambil data produksi sawit dari API');
@@ -695,7 +699,7 @@ const inputLongitudePKS = document.getElementById('longitude-pks');
 const tombolSimpanPKS = document.getElementById('btn-simpan-pks');
 const tombolResetPKS = document.getElementById('btn-reset-pks');
 
-const API_PKS = 'http://localhost:3000/api/lokasi-pks';
+const API_PKS = `${API_BASE}/api/lokasi-pks`;
 
 
 // =====================================

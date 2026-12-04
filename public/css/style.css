@@ -1,0 +1,101 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f7f3;
+}
+
+header {
+    background: #245c3a;
+    color: white;
+    padding: 22px 30px;
+}
+
+header h1 {
+    font-size: 25px;
+    margin-bottom: 8px;
+}
+
+header p {
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+main {
+    padding: 20px;
+}
+
+
+#map {
+    width: 100%;
+    height: 75vh;
+    min-height: 450px;
+    border-radius: 12px;
+    border: 1px solid #ccc;
+    z-index: 1;
+    margin: 15px 0;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+}
+
+
+.info-penelitian {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 12px 20px;
+    background-color: #f1f5e9;
+    color: #31572c;
+    border-bottom: 1px solid #dce5d2;
+}
+
+.info-penelitian p {
+    margin: 0;
+    font-size: 14px;
+}
+
+
+header {
+    background: linear-gradient(135deg, #31572c, #588157);
+    color: white;
+    text-align: center;
+    padding: 25px 15px;
+}
+
+header h1 {
+    margin: 0 0 10px;
+    font-size: 28px;
+    font-weight: 700;
+}
+
+header p {
+    margin: 0 auto;
+    max-width: 850px;
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+
+/* Tampilan kontrol peta Leaflet */
+.leaflet-control-layers,
+.info.legend,
+.info {
+    background: white;
+    border-radius: 8px;
+    padding: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+    font-size: 12px;
+}
+
+.leaflet-control-layers {
+    border: 1px solid #dce5d2;
+}
+
+.info.legend b {
+    color: #31572c;
+}

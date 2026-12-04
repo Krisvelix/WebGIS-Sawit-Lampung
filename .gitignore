@@ -37,3 +37,12 @@ Thumbs.db
 # SQL asli berukuran besar (gunakan versi gzip)
 database/webgis_sawit_lampung.sql
 !backend/.env.example
+
+# Cache dan konfigurasi sementara Firebase
+.firebase/
+
+# File cadangan
+*.backup
+
+# Screenshot duplikat
+webgis-sawit-lampung.png/
